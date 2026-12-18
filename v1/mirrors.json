@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "mirrors": [
+    { "name": "files.litemc.org", "base_url": "https://files.litemc.org/", "priority": 1 },
+    { "name": "github", "base_url": "https://github.com/WhiteBloodC/LiteMC-Release/releases/download/", "priority": 2 }
+  ]
+}
