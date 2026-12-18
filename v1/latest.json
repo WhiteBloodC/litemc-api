@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "channel": "beta",
+  "version": "beta25",
+  "released_at": "2026-11-17",
+  "notes_url": "https://litemc.org/changelog/",
+  "force_update": false,
+  "min_supported_version": null,
+  "downloads": {
+    "windows": {
+      "file": "LiteMC-win-beta25.zip",
+      "size": 47967625,
+      "sha256": "e7ca16dc1ae4273efac1c47a779e8bfeb3b9d2b2b8f3f81742a0467eed5388d6",
+      "urls": [
+        "https://files.litemc.org/LiteMC-win-beta25.zip",
+        "https://github.com/WhiteBloodC/LiteMC-Release/releases/download/beta25/LiteMC-win-beta25.zip"
+      ]
+    },
+    "macos": {
+      "file": "LiteMC-macOS-beta25.zip",
+      "size": 58875748,
+      "sha256": "1088ea04024d4b1ad60cc95e04f40e818f1d8fa9cf88f0d506d10787429c5fa3",
+      "urls": [
+        "https://files.litemc.org/LiteMC-macOS-beta25.zip",
+        "https://github.com/WhiteBloodC/LiteMC-Release/releases/download/beta25/LiteMC-macOS-beta25.zip"
+      ]
+    }
+  }
+}
